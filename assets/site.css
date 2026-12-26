@@ -402,3 +402,8 @@ input::placeholder,textarea::placeholder{color:rgba(243,239,232,.45)}
 .christmas-update a{color:#e8c37a}
 .christmas-update img,.christmas-update video{width:100%;height:auto;border-radius:12px;display:block;margin-bottom:24px}
 @media(max-width:760px){.christmas-update .update-grid{grid-template-columns:1fr}}
+/* Evergreen homepage: no expired event promotion. */
+.hero-next{background:linear-gradient(145deg,rgba(26,48,40,.9),rgba(10,18,17,.92));border:1px solid rgba(216,184,110,.4);position:relative;overflow:hidden}
+.hero-next strong{color:var(--white);position:relative;z-index:1}
+.hero-next:before{content:'✦';position:absolute;right:12px;top:22%;font-size:160px;line-height:1;color:#d8b86e;opacity:.09;pointer-events:none}
+.exp-rose .exp-visual img{object-fit:contain;padding:20%;opacity:.5}

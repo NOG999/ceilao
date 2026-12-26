@@ -76,6 +76,8 @@
     wasFocused=document.activeElement;
     intro.hidden=false;
     intro.classList.remove('is-exiting');
+    delete intro.dataset.scene;
+    void intro.offsetWidth; // Restart scene animations on every replay.
     intro.dataset.scene='one';
     document.body.classList.add('intro-open');
     setPageInert(true);
@@ -86,7 +88,7 @@
   };
 
   const requestedReplay = new URLSearchParams(window.location.search).get('replay') === '1';
-  if(intro && ((safeStorage.get('ceilao-seen-intro') !== 'yes' && !motionOff) || requestedReplay)) playIntro(requestedReplay);
+  if(intro && (!motionOff || requestedReplay)) playIntro(requestedReplay);
   if(intro && requestedReplay) { try { window.history.replaceState(null,'',window.location.pathname + window.location.hash); } catch {} }
   intro?.addEventListener('keydown',e=>{ if(e.key==='Escape'){ e.preventDefault(); hideIntro(); }});
   all('[data-replay]').forEach(btn=>btn.addEventListener('click',()=>{
