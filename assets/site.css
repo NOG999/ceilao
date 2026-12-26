@@ -394,3 +394,11 @@ input::placeholder,textarea::placeholder{color:rgba(243,239,232,.45)}
 .footer-actions .ryvora-credit strong{color:#c6a46a;font-weight:800}
 .footer-actions .ryvora-credit:hover strong,.footer-actions .ryvora-credit:focus-visible strong{color:#f0d49d}
 @media(max-width:600px){.footer-actions .ryvora-credit{width:100%;margin-bottom:4px}}
+
+.christmas-update{background:#17372c;color:#fff;padding:clamp(50px,8vw,110px) 0}
+.christmas-update .update-grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(220px,.8fr);gap:clamp(24px,5vw,70px);align-items:start}
+.christmas-update h2{font-size:clamp(36px,5vw,72px);line-height:1.05;color:#e8c37a;margin:12px 0 24px}
+.christmas-update p{line-height:1.7;margin:0 0 18px}
+.christmas-update a{color:#e8c37a}
+.christmas-update img,.christmas-update video{width:100%;height:auto;border-radius:12px;display:block;margin-bottom:24px}
+@media(max-width:760px){.christmas-update .update-grid{grid-template-columns:1fr}}
